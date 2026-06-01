@@ -46,9 +46,9 @@ namespace SistemaTransportes
             this.lblChofer = new System.Windows.Forms.Label();
             this.cbChofer = new System.Windows.Forms.ComboBox();
             this.txtNombre = new System.Windows.Forms.TextBox();
+            this.lblNombre = new System.Windows.Forms.Label();
             this.lblHora = new System.Windows.Forms.Label();
             this.lblRESGISTRO = new System.Windows.Forms.Label();
-            this.lblNombre = new System.Windows.Forms.Label();
             this.PanelMenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panelSuperior.SuspendLayout();
@@ -298,7 +298,7 @@ namespace SistemaTransportes
             this.btnNuevo.BackColor = System.Drawing.Color.SteelBlue;
             this.btnNuevo.Font = new System.Drawing.Font("Rockwell", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnNuevo.ForeColor = System.Drawing.Color.White;
-            this.btnNuevo.Location = new System.Drawing.Point(363, 120);
+            this.btnNuevo.Location = new System.Drawing.Point(355, 124);
             this.btnNuevo.Name = "btnNuevo";
             this.btnNuevo.Size = new System.Drawing.Size(129, 51);
             this.btnNuevo.TabIndex = 20;
@@ -405,6 +405,18 @@ namespace SistemaTransportes
             this.txtNombre.TabIndex = 11;
             this.txtNombre.TextChanged += new System.EventHandler(this.txtNombre_TextChanged);
             // 
+            // lblNombre
+            // 
+            this.lblNombre.AutoSize = true;
+            this.lblNombre.BackColor = System.Drawing.Color.Transparent;
+            this.lblNombre.Font = new System.Drawing.Font("Porky Bold", 9.749998F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNombre.Location = new System.Drawing.Point(25, 36);
+            this.lblNombre.Name = "lblNombre";
+            this.lblNombre.Size = new System.Drawing.Size(73, 17);
+            this.lblNombre.TabIndex = 10;
+            this.lblNombre.Text = "NOMBRE";
+            this.lblNombre.Click += new System.EventHandler(this.lblNombre_Click);
+            // 
             // lblHora
             // 
             this.lblHora.AutoSize = true;
@@ -428,18 +440,6 @@ namespace SistemaTransportes
             this.lblRESGISTRO.TabIndex = 0;
             this.lblRESGISTRO.Text = "REGISTRO DE OPERACIONES ";
             this.lblRESGISTRO.Click += new System.EventHandler(this.lblRESGISTRO_Click);
-            // 
-            // lblNombre
-            // 
-            this.lblNombre.AutoSize = true;
-            this.lblNombre.BackColor = System.Drawing.Color.Transparent;
-            this.lblNombre.Font = new System.Drawing.Font("Porky Bold", 9.749998F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNombre.Location = new System.Drawing.Point(25, 36);
-            this.lblNombre.Name = "lblNombre";
-            this.lblNombre.Size = new System.Drawing.Size(73, 17);
-            this.lblNombre.TabIndex = 10;
-            this.lblNombre.Text = "NOMBRE";
-            this.lblNombre.Click += new System.EventHandler(this.lblNombre_Click);
             // 
             // Form1
             // 
